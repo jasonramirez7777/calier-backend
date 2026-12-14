@@ -1,0 +1,7 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.calier-token
+.calier.sqlite3*
+*.part

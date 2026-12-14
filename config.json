@@ -1,0 +1,7 @@
+{
+  "output_dir": "abc",
+  "subfolder": "",
+  "database": ".calier.sqlite3",
+  "concurrency": 4,
+  "max_file_mb": 250
+}
